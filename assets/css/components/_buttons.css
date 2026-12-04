@@ -1,0 +1,36 @@
+/*=============== BUTTON ===============*/
+.button {
+    display: inline-flex;
+    background-color: var(--black-color);
+    color: var(--white-color);
+    padding: 1rem 2rem;
+    font-weight: var(--font-semi-bold);
+    border-radius: .75rem;
+    transition: box-shadow .4s;
+}
+
+.button:hover {
+    box-shadow: 0 8px 24px hsla(0, 0%, 0%, .2);
+}
+
+.order__button {
+    width: 32px;
+    height: 32px;
+    display: grid;
+    place-items: center;
+    font-size: 1.5rem;
+    border-radius: .5rem;
+    background-color: var(--black-color);
+    color: var(--first-color);
+    position: absolute;
+    right: .75rem;
+    bottom: .75rem;
+    cursor: pointer;
+}
+
+.footer__button {
+    padding: 1rem 1.5rem;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
